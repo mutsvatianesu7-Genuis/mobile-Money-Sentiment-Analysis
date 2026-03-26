@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment (never commit this)
+venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Optional: ignore the BERT model folder if you don't need it in the deployment
+ecocash_bert_model/
+
+# Ignore any large local data files (if you have them)
+# *.csv   # but we need the CSV – so don't ignore it
